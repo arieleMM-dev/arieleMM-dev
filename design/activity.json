@@ -1,35 +1,31 @@
 {
   "username": "arieleMM-dev",
-  "updated_on": "2026-12-07",
-  "period_start": "2025-12-07",
-  "period_end": "2026-12-07",
+  "updated_on": "2026-12-08",
+  "period_start": "2025-12-08",
+  "period_end": "2026-12-08",
   "calendar_timezone": "UTC",
-  "public_repositories": 18,
-  "contributions": 164,
-  "active_days": 61,
+  "public_repositories": 19,
+  "contributions": 168,
+  "active_days": 62,
   "languages": {
-    "TypeScript": 1878509,
-    "HTML": 485382,
-    "JavaScript": 461747,
-    "Python": 283735,
+    "TypeScript": 1893050,
+    "Rust": 865313,
+    "HTML": 714309,
+    "JavaScript": 476804,
+    "Python": 285771,
     "Jupyter Notebook": 271432,
     "CSS": 133886,
-    "SCSS": 114011,
-    "Astro": 66271,
+    "SCSS": 126233,
+    "Astro": 71069,
     "TeX": 44856,
-    "Dart": 20737,
+    "Dart": 20752,
+    "PowerShell": 9318,
     "Dockerfile": 2346,
     "GDScript": 2030,
-    "PowerShell": 718,
     "Kotlin": 253
   },
   "language_scope": "Bytes in owned public non-fork repositories, excluding this profile repository.",
   "calendar": [
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-08",
       "level": 0,
@@ -1854,6 +1850,11 @@
       "date": "2026-12-07",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "level": 2,
+      "count": 4
     }
   ],
   "projects": [
