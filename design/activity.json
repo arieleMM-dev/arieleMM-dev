@@ -1,8 +1,8 @@
 {
   "username": "arieleMM-dev",
-  "updated_on": "2026-12-11",
-  "period_start": "2025-12-12",
-  "period_end": "2026-12-12",
+  "updated_on": "2026-12-12",
+  "period_start": "2025-12-13",
+  "period_end": "2026-12-13",
   "calendar_timezone": "UTC",
   "public_repositories": 20,
   "contributions": 188,
@@ -26,11 +26,6 @@
   },
   "language_scope": "Bytes in owned public non-fork repositories, excluding this profile repository.",
   "calendar": [
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-13",
       "level": 0,
@@ -1853,6 +1848,11 @@
     },
     {
       "date": "2026-12-12",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
       "level": 0,
       "count": 0
     }
