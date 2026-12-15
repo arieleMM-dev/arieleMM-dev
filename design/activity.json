@@ -1,36 +1,33 @@
 {
   "username": "arieleMM-dev",
-  "updated_on": "2026-12-13",
-  "period_start": "2025-12-14",
-  "period_end": "2026-12-14",
+  "updated_on": "2026-12-15",
+  "period_start": "2025-12-15",
+  "period_end": "2026-12-15",
   "calendar_timezone": "UTC",
-  "public_repositories": 20,
-  "contributions": 188,
-  "active_days": 65,
+  "public_repositories": 21,
+  "contributions": 236,
+  "active_days": 71,
   "languages": {
-    "TypeScript": 1894094,
+    "TypeScript": 1903511,
     "Rust": 1066935,
-    "HTML": 714309,
-    "JavaScript": 482147,
-    "Python": 285771,
+    "HTML": 854319,
+    "Python": 575668,
+    "JavaScript": 497810,
     "Jupyter Notebook": 271432,
-    "CSS": 133886,
-    "SCSS": 130248,
-    "Astro": 74300,
+    "CSS": 134081,
+    "SCSS": 120623,
+    "Astro": 78507,
     "TeX": 44856,
     "Dart": 20752,
     "PowerShell": 9318,
-    "Dockerfile": 2346,
+    "Dockerfile": 3255,
     "GDScript": 2030,
+    "Java": 855,
+    "Go": 785,
     "Kotlin": 253
   },
   "language_scope": "Bytes in owned public non-fork repositories, excluding this profile repository.",
   "calendar": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-15",
       "level": 0,
@@ -598,7 +595,7 @@
     },
     {
       "date": "2026-04-07",
-      "level": 2,
+      "level": 3,
       "count": 5
     },
     {
@@ -1458,7 +1455,7 @@
     },
     {
       "date": "2026-09-26",
-      "level": 2,
+      "level": 3,
       "count": 5
     },
     {
@@ -1553,7 +1550,7 @@
     },
     {
       "date": "2026-10-15",
-      "level": 2,
+      "level": 3,
       "count": 5
     },
     {
@@ -1683,7 +1680,7 @@
     },
     {
       "date": "2026-11-10",
-      "level": 2,
+      "level": 3,
       "count": 5
     },
     {
@@ -1718,7 +1715,7 @@
     },
     {
       "date": "2026-11-17",
-      "level": 2,
+      "level": 3,
       "count": 5
     },
     {
@@ -1783,28 +1780,28 @@
     },
     {
       "date": "2026-11-30",
-      "level": 2,
-      "count": 4
+      "level": 3,
+      "count": 6
     },
     {
       "date": "2026-12-01",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-12-02",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-12-03",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 2
     },
     {
       "date": "2026-12-04",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-12-05",
@@ -1818,13 +1815,13 @@
     },
     {
       "date": "2026-12-07",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 3
     },
     {
       "date": "2026-12-08",
-      "level": 2,
-      "count": 5
+      "level": 4,
+      "count": 7
     },
     {
       "date": "2026-12-09",
@@ -1853,6 +1850,11 @@
     },
     {
       "date": "2026-12-14",
+      "level": 4,
+      "count": 36
+    },
+    {
+      "date": "2026-12-15",
       "level": 0,
       "count": 0
     }
