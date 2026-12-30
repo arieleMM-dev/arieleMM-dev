@@ -648,7 +648,7 @@
     "size": 34
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "GitHub activity",
     "x": 56,
     "end": 355.9,
@@ -656,15 +656,15 @@
     "size": 42
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "255",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "256",
     "x": 56,
-    "end": 206.8,
+    "end": 210.1,
     "y": 183,
     "size": 86
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Public contributions",
     "x": 56,
     "end": 315.7,
@@ -672,7 +672,7 @@
     "size": 28
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "21",
     "x": 504,
     "end": 590.8,
@@ -680,7 +680,7 @@
     "size": 86
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Repositories",
     "x": 504,
     "end": 667.9,
@@ -688,15 +688,15 @@
     "size": 28
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "73",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "74",
     "x": 886,
-    "end": 980.2,
+    "end": 982.8,
     "y": 183,
     "size": 86
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Active days",
     "x": 886,
     "end": 1034.8,
@@ -704,7 +704,7 @@
     "size": 28
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Contribution rhythm",
     "x": 56,
     "end": 335.2,
@@ -712,7 +712,7 @@
     "size": 29
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Dec 2025",
     "x": 56,
     "end": 168.8,
@@ -720,7 +720,7 @@
     "size": 26
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Dec 2026",
     "x": 1030.1,
     "end": 1144.0,
@@ -728,7 +728,7 @@
     "size": 26
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Explore contribution activity",
     "x": 56,
     "end": 422.9,
@@ -736,9 +736,9 @@
     "size": 27
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "Updated 29 Dec 2026",
-    "x": 864.2,
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "Updated 30 Dec 2026",
+    "x": 864.9,
     "end": 1104.0,
     "y": 633,
     "size": 24
@@ -753,9 +753,9 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "34.1%",
+    "text": "35.5%",
     "x": 56,
-    "end": 156.2,
+    "end": 161.3,
     "y": 229,
     "size": 36
   },
@@ -769,9 +769,9 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "19.1%",
+    "text": "20.3%",
     "x": 275,
-    "end": 370.5,
+    "end": 382.6,
     "y": 229,
     "size": 36
   },
@@ -785,9 +785,9 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "15.3%",
+    "text": "11.9%",
     "x": 494,
-    "end": 593.5,
+    "end": 589.5,
     "y": 229,
     "size": 36
   },
@@ -801,9 +801,9 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "10.3%",
+    "text": "10.9%",
     "x": 713,
-    "end": 814.6,
+    "end": 816.4,
     "y": 229,
     "size": 36
   },
@@ -817,9 +817,9 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "21.2%",
+    "text": "21.5%",
     "x": 932,
-    "end": 1032.2,
+    "end": 1032.1,
     "y": 229,
     "size": 36
   },
@@ -840,7 +840,7 @@
     "size": 24
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "GitHub activity",
     "x": 36,
     "end": 300.2,
@@ -848,15 +848,15 @@
     "size": 37
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "255",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "256",
     "x": 36,
-    "end": 200.9,
+    "end": 204.4,
     "y": 190,
     "size": 94
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Public contributions",
     "x": 36,
     "end": 332.8,
@@ -864,7 +864,7 @@
     "size": 32
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "21",
     "x": 431.7,
     "end": 504.3,
@@ -872,7 +872,7 @@
     "size": 72
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Repositories",
     "x": 374.4,
     "end": 561.6,
@@ -880,15 +880,15 @@
     "size": 32
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "73 active days",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "74 active days",
     "x": 36,
-    "end": 260.5,
+    "end": 261.7,
     "y": 317,
     "size": 34
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Past year",
     "x": 466.0,
     "end": 604.0,
@@ -896,7 +896,7 @@
     "size": 32
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "Weekly activity",
     "x": 36,
     "end": 278.5,
@@ -904,7 +904,7 @@
     "size": 34
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "26-week trend",
     "x": 36,
     "end": 252.8,
@@ -912,7 +912,7 @@
     "size": 32
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
     "text": "View contributions",
     "x": 36,
     "end": 324.5,
@@ -920,10 +920,10 @@
     "size": 32
   },
   {
-    "asset": "GitHub public activity: 21 repositories, 255 contributions, 73 active days. Updated 2026-12-29.",
-    "text": "Updated 29 Dec 2026",
+    "asset": "GitHub public activity: 21 repositories, 256 contributions, 74 active days. Updated 2026-12-30.",
+    "text": "Updated 30 Dec 2026",
     "x": 36,
-    "end": 355.7,
+    "end": 354.8,
     "y": 831,
     "size": 32
   },
@@ -945,8 +945,8 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "34.1%",
-    "x": 514.9,
+    "text": "35.5%",
+    "x": 510.4,
     "end": 604.0,
     "y": 207,
     "size": 32
@@ -961,8 +961,8 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "19.1%",
-    "x": 519.1,
+    "text": "20.3%",
+    "x": 508.4,
     "end": 604.0,
     "y": 272,
     "size": 32
@@ -977,8 +977,8 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "15.3%",
-    "x": 515.5,
+    "text": "11.9%",
+    "x": 519.1,
     "end": 604.0,
     "y": 337,
     "size": 32
@@ -993,8 +993,8 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "10.3%",
-    "x": 513.7,
+    "text": "10.9%",
+    "x": 512.1,
     "end": 604.0,
     "y": 402,
     "size": 32
@@ -1009,8 +1009,8 @@
   },
   {
     "asset": "Public code by language. Share of code bytes across owned public non-fork repositories, excluding profile graphics.",
-    "text": "21.2%",
-    "x": 514.9,
+    "text": "21.5%",
+    "x": 515.1,
     "end": 604.0,
     "y": 467,
     "size": 32
