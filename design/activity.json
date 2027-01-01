@@ -1,8 +1,8 @@
 {
   "username": "arieleMM-dev",
-  "updated_on": "2026-12-31",
-  "period_start": "2025-12-31",
-  "period_end": "2026-12-31",
+  "updated_on": "2027-01-01",
+  "period_start": "2026-01-01",
+  "period_end": "2027-01-01",
   "calendar_timezone": "UTC",
   "public_repositories": 21,
   "contributions": 256,
@@ -28,11 +28,6 @@
   },
   "language_scope": "Bytes in owned public non-fork repositories, excluding this profile repository.",
   "calendar": [
-    {
-      "date": "2025-12-31",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2026-01-01",
       "level": 0,
@@ -1857,6 +1852,11 @@
       "date": "2026-12-31",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "level": 0,
+      "count": 0
     }
   ],
   "projects": [
@@ -1875,7 +1875,7 @@
   ],
   "sources": [
     "https://api.github.com/users/arieleMM-dev/repos",
-    "https://github.com/users/arieleMM-dev/contributions?from=2025-01-01&to=2025-12-31",
-    "https://github.com/users/arieleMM-dev/contributions?from=2026-01-01&to=2026-12-31"
+    "https://github.com/users/arieleMM-dev/contributions?from=2026-01-01&to=2026-12-31",
+    "https://github.com/users/arieleMM-dev/contributions?from=2027-01-01&to=2027-12-31"
   ]
 }
